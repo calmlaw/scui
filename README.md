@@ -31,8 +31,8 @@ SCUI的宗旨是 让一切复杂的东西傻瓜化。
 
 | 类型 | 链接 |
 | -------- | -------- |
-| 文档地址 | [http://scui.ui.xn--48s.net/](http://scui.ui.xn--48s.net/) |
-| 演示地址  | [http://scui.ui.xn--48s.net/demo/#/login](http://scui.ui.xn--48s.net/demo/#/login) |
+| 文档地址 | [http://scui.ui.学.net/](http://scui.ui.学.net/) |
+| 演示地址  | [http://scui.ui.学.net/demo/#/login](http://scui.ui.学.net/demo/#/login) |
 
 
 

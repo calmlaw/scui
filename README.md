@@ -31,8 +31,8 @@ SCUI的宗旨是 让一切复杂的东西傻瓜化。
 
 | 类型 | 链接 |
 | -------- | -------- |
-| 文档地址 | https://lolicode.gitee.io/scui-doc/ |
-| 演示地址  | https://lolicode.gitee.io/scui-doc/demo/#/login |
+| 文档地址 | [http://scui.ui.xn--48s.net/](http://scui.ui.xn--48s.net/) |
+| 演示地址  | [http://scui.ui.xn--48s.net/demo/#/login](http://scui.ui.xn--48s.net/demo/#/login) |
 
 
 
@@ -54,7 +54,7 @@ SCUI的宗旨是 让一切复杂的东西傻瓜化。
 ## 安装教程
 ``` sh
 # 克隆项目
-git clone https://gitee.com/lolicode/scui.git
+git clone https://gitee.com/momayun_1_0/scui.git
 
 # 进入项目目录
 cd scui
